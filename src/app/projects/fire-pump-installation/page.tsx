@@ -141,7 +141,7 @@ export default function FirePumpPage() {
       <section className="py-20 md:py-28">
         <div className="w-[90%] max-w-[1300px] mx-auto bg-[#83A52F] p-9 md:p-16 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
           <h2 className="text-3xl md:text-5xl font-semibold max-w-2xl">
-            Let's discuss your fire pump requirements.
+            Let&apos;s discuss your fire pump requirements.
           </h2>
 
           <Link href="/contact" className="inline-flex items-center gap-3 bg-[#080808] text-white px-7 py-5 text-xs font-bold uppercase tracking-wider hover:bg-white hover:text-[#080808] transition-colors shrink-0">
