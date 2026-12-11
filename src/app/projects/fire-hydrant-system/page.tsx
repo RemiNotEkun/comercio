@@ -1,0 +1,153 @@
+
+import Link from "next/link";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import {
+  ArrowLeft,
+  ArrowUpRight,
+  MapPin,
+  CalendarDays,
+  Flame,
+  ShieldCheck,
+} from "lucide-react";
+
+const gallery = [
+  "Fire Hydrant Pipe Installation",
+  "Hose Cabinet Installation",
+  "System Testing and Commissioning",
+];
+
+export default function FireHydrantPage() {
+  return (
+    <main className="bg-[#F7F7F5] text-[#080808]">
+      <Navbar />
+
+      <section className="bg-[#080808] text-white py-24 md:py-32">
+        <div className="w-[90%] max-w-[1300px] mx-auto">
+          <Link href="/projects" className="inline-flex items-center gap-2 text-white/50 text-xs uppercase tracking-wider hover:text-[#83A52F] mb-12">
+            <ArrowLeft size={15} /> Back to Projects
+          </Link>
+
+          <p className="text-[#83A52F] text-xs font-bold tracking-[0.25em] uppercase mb-6">
+            Fire Safety Project
+          </p>
+
+          <h1 className="text-4xl md:text-7xl font-semibold leading-tight max-w-5xl">
+            Fire Hydrant <span className="text-[#83A52F]">System</span> Installation
+          </h1>
+
+          <p className="text-white/55 max-w-2xl text-base md:text-lg leading-8 mt-8">
+            Fire protection infrastructure designed to support effective
+            emergency response and improve facility safety.
+          </p>
+        </div>
+      </section>
+
+      <section className="py-20 md:py-28">
+        <div className="w-[90%] max-w-[1300px] mx-auto grid lg:grid-cols-[1.2fr_0.8fr] gap-16">
+          <div>
+            <p className="text-[#83A52F] text-xs font-bold tracking-[0.25em] uppercase mb-5">
+              Project Overview
+            </p>
+
+            <h2 className="text-3xl md:text-4xl font-semibold mb-7">
+              Fire protection infrastructure that matters.
+            </h2>
+
+            <p className="text-black/55 leading-8 mb-5">
+              Comercio International Limited undertakes fire hydrant
+              installation projects, including hydrant pipework, hose
+              cabinets and system commissioning.
+            </p>
+
+            <p className="text-black/55 leading-8">
+              Our work focuses on delivering practical fire protection
+              infrastructure that supports the safety requirements of
+              commercial and industrial facilities.
+            </p>
+          </div>
+
+          <div className="bg-white p-8 md:p-10 h-fit">
+            <p className="text-[#83A52F] text-xs font-bold tracking-[0.2em] uppercase mb-8">
+              Project Information
+            </p>
+
+            <div className="space-y-7">
+              <div className="flex gap-4">
+                <Flame className="text-[#83A52F]" size={21} />
+                <div>
+                  <p className="text-xs text-black/40 mb-2">Project Type</p>
+                  <p className="text-sm font-semibold">Fire Hydrant System</p>
+                </div>
+              </div>
+
+              <div className="flex gap-4">
+                <MapPin className="text-[#83A52F]" size={21} />
+                <div>
+                  <p className="text-xs text-black/40 mb-2">Location</p>
+                  <p className="text-sm font-semibold">Not specified</p>
+                </div>
+              </div>
+
+              <div className="flex gap-4">
+                <CalendarDays className="text-[#83A52F]" size={21} />
+                <div>
+                  <p className="text-xs text-black/40 mb-2">Year</p>
+                  <p className="text-sm font-semibold">Not specified</p>
+                </div>
+              </div>
+
+              <div className="flex gap-4">
+                <ShieldCheck className="text-[#83A52F]" size={21} />
+                <div>
+                  <p className="text-xs text-black/40 mb-2">Specialisation</p>
+                  <p className="text-sm font-semibold">Fire Protection</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white py-20 md:py-28">
+        <div className="w-[90%] max-w-[1300px] mx-auto">
+          <p className="text-[#83A52F] text-xs font-bold tracking-[0.25em] uppercase mb-5">
+            Project Gallery
+          </p>
+
+          <h2 className="text-3xl md:text-5xl font-semibold mb-12">
+            Installation and project details.
+          </h2>
+
+          <div className="grid md:grid-cols-3 gap-5">
+            {gallery.map((item, index) => (
+              <div key={item}>
+                <div className="aspect-[4/3] bg-[#E9E9E5] flex flex-col items-center justify-center text-center p-6">
+                  <Flame size={34} className="text-[#83A52F] mb-4" />
+                  <span className="text-[10px] uppercase tracking-[0.2em] text-black/35">
+                    Project Photograph {index + 1}
+                  </span>
+                </div>
+                <h3 className="font-semibold text-lg mt-5">{item}</h3>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 md:py-28">
+        <div className="w-[90%] max-w-[1300px] mx-auto bg-[#83A52F] p-9 md:p-16 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+          <h2 className="text-3xl md:text-5xl font-semibold max-w-2xl">
+            Need a dependable fire protection solution?
+          </h2>
+
+          <Link href="/contact" className="inline-flex items-center gap-3 bg-[#080808] text-white px-7 py-5 text-xs font-bold uppercase tracking-wider hover:bg-white hover:text-[#080808] transition-colors shrink-0">
+            Contact Our Team <ArrowUpRight size={16} />
+          </Link>
+        </div>
+      </section>
+
+      <Footer />
+    </main>
+  );
+}

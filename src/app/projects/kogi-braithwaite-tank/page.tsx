@@ -1,0 +1,198 @@
+
+import Link from "next/link";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import {
+  ArrowLeft,
+  ArrowUpRight,
+  MapPin,
+  CalendarDays,
+  Droplets,
+} from "lucide-react";
+
+const gallery = [
+  {
+    title: "Tank Installation",
+    description: "Installation process of the galvanized steel tank.",
+  },
+  {
+    title: "Tank Assembly",
+    description: "The tank structure during assembly.",
+  },
+  {
+    title: "Completed Tank",
+    description: "The completed water storage installation.",
+  },
+];
+
+export default function KogiBraithwaiteTankPage() {
+  return (
+    <main className="bg-[#F7F7F5] text-[#080808]">
+      <Navbar />
+
+      {/* HERO */}
+      <section className="bg-[#080808] text-white py-24 md:py-32">
+        <div className="w-[90%] max-w-[1300px] mx-auto">
+          <Link
+            href="/projects"
+            className="inline-flex items-center gap-2 text-white/50 text-xs uppercase tracking-wider hover:text-[#83A52F] transition-colors mb-12"
+          >
+            <ArrowLeft size={15} />
+            Back to Projects
+          </Link>
+
+          <p className="text-[#83A52F] text-xs font-bold tracking-[0.25em] uppercase mb-6">
+            Water Storage Project / 2023
+          </p>
+
+          <h1 className="text-4xl md:text-6xl lg:text-7xl font-semibold leading-[1.08] tracking-tight max-w-5xl">
+            58,000-Litre{" "}
+            <span className="text-[#83A52F]">Braithwaite Water Tank</span>
+            {" "}Installation
+          </h1>
+
+          <p className="text-white/55 max-w-2xl text-base md:text-lg leading-8 mt-8">
+            A galvanized steel water storage installation delivered by
+            Comercio International Limited in Kogi State, Nigeria.
+          </p>
+        </div>
+      </section>
+
+      {/* OVERVIEW */}
+      <section className="py-20 md:py-28">
+        <div className="w-[90%] max-w-[1300px] mx-auto grid lg:grid-cols-[1.2fr_0.8fr] gap-16">
+          <div>
+            <p className="text-[#83A52F] text-xs font-bold tracking-[0.25em] uppercase mb-5">
+              Project Overview
+            </p>
+
+            <h2 className="text-3xl md:text-4xl font-semibold leading-tight mb-7">
+              Dependable galvanized steel water storage.
+            </h2>
+
+            <p className="text-black/55 leading-8 mb-5">
+              In 2023, Comercio International Limited supplied and installed
+              a 58,000-litre galvanized steel Braithwaite water tank in Kogi
+              State.
+            </p>
+
+            <p className="text-black/55 leading-8">
+              This project forms part of our water storage portfolio,
+              demonstrating our ability to deliver tank solutions for
+              different capacity requirements.
+            </p>
+          </div>
+
+          <div className="bg-white p-8 md:p-10 h-fit">
+            <p className="text-[#83A52F] text-xs font-bold tracking-[0.2em] uppercase mb-8">
+              Project Information
+            </p>
+
+            <div className="space-y-7">
+              <div className="flex items-start gap-4">
+                <Droplets className="text-[#83A52F]" size={21} />
+                <div>
+                  <p className="text-xs text-black/40 mb-2">Project Type</p>
+                  <p className="text-sm font-semibold">
+                    Galvanized Steel Braithwaite Tank
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4">
+                <MapPin className="text-[#83A52F]" size={21} />
+                <div>
+                  <p className="text-xs text-black/40 mb-2">Location</p>
+                  <p className="text-sm font-semibold">Kogi State, Nigeria</p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4">
+                <CalendarDays className="text-[#83A52F]" size={21} />
+                <div>
+                  <p className="text-xs text-black/40 mb-2">Year</p>
+                  <p className="text-sm font-semibold">2023</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="border-t border-black/10 mt-8 pt-8">
+              <p className="text-xs text-black/40 mb-2">Storage Capacity</p>
+              <p className="text-3xl font-semibold">
+                58,000 <span className="text-[#83A52F]">L</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* GALLERY */}
+      <section className="bg-white py-20 md:py-28">
+        <div className="w-[90%] max-w-[1300px] mx-auto">
+          <div className="mb-12">
+            <p className="text-[#83A52F] text-xs font-bold tracking-[0.25em] uppercase mb-5">
+              Project Gallery
+            </p>
+
+            <h2 className="text-3xl md:text-5xl font-semibold">
+              The project in focus.
+            </h2>
+
+            <p className="text-black/50 text-sm leading-7 max-w-xl mt-5">
+              Approved project photographs will be added here once available.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {gallery.map((item, index) => (
+              <div key={item.title}>
+                <div className="aspect-[4/3] bg-[#E9E9E5] flex flex-col items-center justify-center text-center p-6">
+                  <Droplets
+                    size={34}
+                    strokeWidth={1.2}
+                    className="text-[#83A52F] mb-4"
+                  />
+                  <span className="text-[10px] uppercase tracking-[0.2em] text-black/35">
+                    Project Photograph {index + 1}
+                  </span>
+                </div>
+
+                <h3 className="font-semibold text-lg mt-5">
+                  {item.title}
+                </h3>
+
+                <p className="text-sm text-black/45 leading-6 mt-2">
+                  {item.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="py-20 md:py-28">
+        <div className="w-[90%] max-w-[1300px] mx-auto bg-[#83A52F] p-9 md:p-16 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+          <div className="max-w-2xl">
+            <p className="text-black/55 text-xs font-bold tracking-[0.2em] uppercase mb-5">
+              Have a Similar Project?
+            </p>
+
+            <h2 className="text-3xl md:text-5xl font-semibold leading-tight">
+              Need a reliable water storage solution?
+            </h2>
+          </div>
+
+          <Link
+            href="/contact"
+            className="inline-flex items-center gap-3 bg-[#080808] text-white px-7 py-5 text-xs font-bold uppercase tracking-wider hover:bg-white hover:text-[#080808] transition-colors shrink-0"
+          >
+            Talk to Our Team <ArrowUpRight size={16} />
+          </Link>
+        </div>
+      </section>
+
+      <Footer />
+    </main>
+  );
+}
