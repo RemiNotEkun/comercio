@@ -43,7 +43,7 @@ const projects = [
     location: "Project location to be confirmed",
     year: "",
     category: "Fire Safety",
-    image: "/images/projects/fire-hydrant/main.jpg",
+    image: "/images/fire-systems/fire-hydrant-hose-cabinet.jpg",
     href: "/projects/fire-hydrant-system",
   },
   {
@@ -51,7 +51,7 @@ const projects = [
     location: "Project location to be confirmed",
     year: "",
     category: "Fire Safety",
-    image: "/images/projects/fire-pump/main.jpg",
+    image: "/images/fire-systems/fire-pump-installation.jpg",
     href: "/projects/fire-pump-installation",
   },
 ];

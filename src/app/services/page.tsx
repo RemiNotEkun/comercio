@@ -1,6 +1,6 @@
 
 import Link from "next/link";
-
+import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import {
@@ -13,12 +13,15 @@ import {
   Headset,
 } from "lucide-react";
 
+
 const services = [
   {
     number: "01",
     title: "Water Tank Sales & Installation",
     description:
       "We provide dependable water storage solutions, from product supply to professional installation. Our solutions are designed to meet the storage requirements of residential, commercial and industrial facilities.",
+    image: "/images/projects/borno-tank/main.jpg",
+    imageAlt: "Large galvanized steel water storage tank installation",
     features: [
       "Galvanized steel Braithwaite tanks",
       "Glass Reinforced Plastic (GRP) tanks",
@@ -32,6 +35,8 @@ const services = [
     title: "Fire Pump Systems",
     description:
       "We supply and install reliable fire pump systems designed to support effective fire protection infrastructure and meet the operational demands of different facilities.",
+    image: "/images/fire-systems/fire-pump-installation.jpg",
+    imageAlt: "Fire pump installation",
     features: [
       "Diesel-driven fire pumps",
       "Electric fire pumps",
@@ -45,6 +50,8 @@ const services = [
     title: "Integrated Fire & Safety Systems",
     description:
       "We deliver integrated fire detection and suppression solutions to help protect people, property and critical infrastructure.",
+    image: "/images/fire-systems/fire-hydrant-hose-cabinet.jpg",
+    imageAlt: "Fire hydrant and hose cabinet installation",
     features: [
       "Fire alarm and detection systems",
       "Smoke, heat and flame detectors",
@@ -55,6 +62,7 @@ const services = [
     icon: ShieldCheck,
   },
 ];
+
 
 const supportServices = [
   {
@@ -134,6 +142,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
+      
       {/* MAIN SERVICES */}
       <section className="pb-24 md:pb-32">
         <div className="w-[90%] max-w-[1300px] mx-auto">
@@ -146,54 +155,69 @@ export default function ServicesPage() {
                 Our Core Services
               </h2>
             </div>
+
             <p className="hidden md:block text-black/45 text-sm max-w-xs leading-6">
               Purpose-driven engineering services for essential infrastructure.
             </p>
           </div>
 
-          <div className="space-y-6">
+          <div className="space-y-10">
             {services.map((service) => {
               const Icon = service.icon;
 
               return (
                 <article
                   key={service.number}
-                  className="grid lg:grid-cols-[110px_1fr_1fr] gap-8 lg:gap-12 border-t border-black/15 py-10 md:py-14"
+                  className="grid lg:grid-cols-2 gap-8 lg:gap-14 border-t border-black/15 pt-10 md:pt-14"
                 >
-                  <div className="flex lg:flex-col items-center lg:items-start justify-between lg:justify-start gap-5">
-                    <span className="text-sm text-black/35 font-semibold">
+                  {/* Service image */}
+                  <div className="relative h-[280px] md:h-[380px] lg:h-[420px] overflow-hidden bg-black/5 group">
+                    <Image
+                      src={service.image}
+                      alt={service.imageAlt}
+                      fill
+                      sizes="(max-width: 1024px) 90vw, 45vw"
+                      className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/35 to-transparent" />
+
+                    <span className="absolute bottom-6 left-6 text-white text-sm font-semibold tracking-widest">
                       {service.number}
                     </span>
-                    <div className="w-14 h-14 bg-[#83A52F]/10 flex items-center justify-center text-[#83A52F]">
-                      <Icon size={27} strokeWidth={1.5} />
-                    </div>
                   </div>
 
-                  <div>
+                  {/* Service content */}
+                  <div className="flex flex-col justify-center">
+                    <div className="w-14 h-14 bg-[#83A52F]/10 flex items-center justify-center text-[#83A52F] mb-7">
+                      <Icon size={27} strokeWidth={1.5} />
+                    </div>
+
                     <h3 className="text-2xl md:text-3xl font-semibold leading-tight mb-5">
                       {service.title}
                     </h3>
-                    <p className="text-black/55 leading-8 text-sm md:text-base max-w-xl">
+
+                    <p className="text-black/55 leading-8 text-sm md:text-base mb-8">
                       {service.description}
                     </p>
-                  </div>
 
-                  <div className="bg-white p-7 md:p-9">
-                    <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#83A52F] mb-6">
-                      Service Includes
-                    </p>
+                    <div className="bg-white p-7 md:p-9">
+                      <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#83A52F] mb-6">
+                        Service Includes
+                      </p>
 
-                    <ul className="space-y-4">
-                      {service.features.map((feature) => (
-                        <li
-                          key={feature}
-                          className="flex items-start gap-3 text-sm text-black/65"
-                        >
-                          <span className="w-1.5 h-1.5 bg-[#83A52F] mt-1.5 shrink-0" />
-                          {feature}
-                        </li>
-                      ))}
-                    </ul>
+                      <ul className="space-y-4">
+                        {service.features.map((feature) => (
+                          <li
+                            key={feature}
+                            className="flex items-start gap-3 text-sm text-black/65"
+                          >
+                            <span className="w-1.5 h-1.5 bg-[#83A52F] mt-1.5 shrink-0" />
+                            {feature}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
                   </div>
                 </article>
               );
@@ -201,6 +225,7 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
+
 
       {/* SUPPORT SERVICES */}
       <section className="bg-[#080808] text-white py-24 md:py-32">

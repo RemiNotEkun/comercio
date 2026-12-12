@@ -2,6 +2,7 @@
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import Image from "next/image";
 import {
   ArrowLeft,
   ArrowUpRight,
@@ -14,14 +15,17 @@ const gallery = [
   {
     title: "Tank Installation",
     description: "The galvanized steel tank installation process.",
+    image: "/images/projects/edo-tank/installation-1.jpg",
   },
   {
     title: "External Tank Finishing",
     description: "External finishing and painting of the tank.",
+    image: "/images/projects/edo-tank/installation-2.jpg",
   },
   {
     title: "Completed Installation",
     description: "The completed water storage installation.",
+    image: "/images/projects/edo-tank/main.jpg",
   },
 ];
 
@@ -145,18 +149,17 @@ export default function EdoBraithwaiteTankPage() {
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {gallery.map((item, index) => (
+            {gallery.map((item, ) => (
               <div key={item.title}>
-                <div className="aspect-[4/3] bg-[#E9E9E5] flex flex-col items-center justify-center text-center p-6">
-                  <Droplets
-                    size={34}
-                    strokeWidth={1.2}
-                    className="text-[#83A52F] mb-4"
-                  />
-                  <span className="text-[10px] uppercase tracking-[0.2em] text-black/35">
-                    Project Photograph {index + 1}
-                  </span>
-                </div>
+                <div className="relative aspect-[4/3] overflow-hidden bg-[#E9E9E5]">
+  <Image
+    src={item.image}
+    alt={item.title}
+    fill
+    className="object-cover transition-transform duration-700 group-hover:scale-105"
+    sizes="(max-width: 768px) 100vw, 33vw"
+  />
+</div>
 
                 <h3 className="font-semibold text-lg mt-5">
                   {item.title}

@@ -1,8 +1,8 @@
-
 "use client";
 
 import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 
 const projects = [
   {
@@ -12,6 +12,7 @@ const projects = [
     location: "Borno State",
     year: "2023",
     description: "Supply and installation of a large-capacity galvanized steel water storage tank.",
+    image: "/images/projects/borno-tank/main.jpg",
   },
   {
     number: "02",
@@ -20,6 +21,7 @@ const projects = [
     location: "Kogi State",
     year: "2023",
     description: "Installation of a GRP water storage tank.",
+    image: "/images/projects/kogi-grp-tank/main.jpg"
   },
   {
     number: "03",
@@ -28,6 +30,7 @@ const projects = [
     location: "Kogi State",
     year: "2023",
     description: "Supply and installation of a galvanized steel water storage tank.",
+    image: "/images/projects/kogi-braithwaite-tank/main.jpg"
   },
   {
     number: "04",
@@ -36,22 +39,25 @@ const projects = [
     location: "Edo State",
     year: "2023",
     description: "Supply and installation of a galvanized steel water storage tank.",
+    image: "/images/projects/edo-tank/main.jpg"
   },
   {
     number: "05",
     category: "Fire Safety",
     title: "Fire Hydrant System",
-    location: "Project location not specified",
-    year: "—",
+    location: "",
+    year: "2023",
     description: "Installation and commissioning of a fire hydrant system.",
+    image: "/images/fire-systems/fire-hydrant-hose-cabinet.jpg"
   },
   {
     number: "06",
     category: "Fire Safety",
     title: "Fire Pump Installation",
-    location: "Project location not specified",
-    year: "—",
+    location: "",
+    year: "2024",
     description: "Supply and installation of fire pump equipment.",
+    image: "/images/fire-systems/fire-pump-installation.jpg"
   },
 ];
 
@@ -112,20 +118,19 @@ export default function Projects() {
               className="group overflow-hidden border border-black/10 bg-white"
             >
               {/* Image placeholder */}
-              <div className="relative flex aspect-[16/9] items-center justify-center overflow-hidden bg-[#E8E9E3]">
-                <div className="text-center">
-                  <span className="text-xs font-bold uppercase tracking-[0.3em] text-[#83A52F]">
-                    {project.category}
-                  </span>
-                  <p className="mt-3 text-sm text-gray-500">
-                    Project photograph coming soon
-                  </p>
-                </div>
+             <div className="relative aspect-[16/9] overflow-hidden bg-[#E8E9E3]">
+  <Image
+  src={project.image}
+  alt={project.title}
+  fill
+  className="object-cover transition-transform duration-700 group-hover:scale-105"
+  sizes="(max-width: 768px) 100vw, 50vw"
+/>
 
-                <span className="absolute left-5 top-5 bg-[#080808] px-3 py-2 text-xs font-semibold text-white">
-                  {project.year}
-                </span>
-              </div>
+  <span className="absolute left-5 top-5 z-10 bg-[#080808] px-3 py-2 text-xs font-semibold text-white">
+    {project.year}
+  </span>
+</div>
 
               <div className="p-7 md:p-9">
                 <div className="flex items-center justify-between gap-4">

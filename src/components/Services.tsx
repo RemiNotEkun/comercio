@@ -1,4 +1,5 @@
 
+import Image from "next/image";
 import {
   ArrowUpRight,
   Droplets,
@@ -21,6 +22,8 @@ const services = [
       "Supply and professional installation",
     ],
     icon: Droplets,
+    image: "/images/projects/borno-tank/installation-1.jpg",
+    imageAlt: "Braithwaite water tank installation",
   },
   {
     number: "02",
@@ -33,6 +36,8 @@ const services = [
       "Combined fire pump systems",
     ],
     icon: Flame,
+    image: "/images/fire-systems/fire-pump-installation.jpg",
+    imageAlt: "Installed industrial fire pump system",
   },
   {
     number: "03",
@@ -45,6 +50,8 @@ const services = [
       "Gaseous fire suppression systems",
     ],
     icon: ShieldCheck,
+    image: "/images/fire-systems/lpg-sprinkler-installation.jpg",
+    imageAlt: "Fire sprinkler installation for LPG tanks",
   },
 ];
 
@@ -61,8 +68,32 @@ const additionalServices = [
   },
   {
     title: "Consulting Services",
-    description: "Professional advice on safety compliance and infrastructure optimization.",
+    description:
+      "Professional advice on safety compliance and infrastructure optimization.",
     icon: ClipboardCheck,
+  },
+];
+
+const safetyHighlights = [
+  {
+    title: "Fire Hydrant Systems",
+    image: "/images/fire-systems/fire-hydrant-hose-cabinet.jpg",
+    alt: "Fire hydrant and hose cabinet",
+  },
+  {
+    title: "Fire Detection",
+    image: "/images/fire-systems/smoke-detector-installation.jpg",
+    alt: "Smoke detector installation",
+  },
+  {
+    title: "Fire Alarm Systems",
+    image: "/images/fire-systems/fire-alarm-control-panel-configuration.jpg",
+    alt: "Fire alarm control panel configuration",
+  },
+  {
+    title: "Fire Suppression",
+    image: "/images/fire-systems/co2-suppression-system-installation.jpg",
+    alt: "CO2 fire suppression system installation",
   },
 ];
 
@@ -101,50 +132,109 @@ export default function Services() {
             return (
               <article
                 key={service.number}
-                className="group flex min-h-[430px] flex-col border border-black/10 bg-[#F8F8F6] p-7 transition-all duration-300 hover:-translate-y-2 hover:bg-[#080808] md:p-9"
+                className="group flex min-h-[650px] flex-col overflow-hidden border border-black/10 bg-[#F8F8F6] transition-all duration-300 hover:-translate-y-2 hover:bg-[#080808]"
               >
-                <div className="flex items-center justify-between">
-                  <span className="text-xs font-semibold tracking-widest text-[#83A52F]">
+                {/* Service photograph */}
+                <div className="relative h-56 w-full overflow-hidden bg-black/10">
+                  <Image
+                    src={service.image}
+                    alt={service.imageAlt}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 33vw"
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
+
+                  <span className="absolute bottom-5 left-7 text-xs font-semibold tracking-widest text-white">
                     {service.number} / SERVICE
                   </span>
+                </div>
 
-                  <div className="flex h-12 w-12 items-center justify-center bg-[#83A52F]/10 text-[#83A52F] transition-colors group-hover:bg-[#83A52F] group-hover:text-black">
-                    <Icon size={23} strokeWidth={1.6} />
+                <div className="flex flex-1 flex-col p-7 md:p-9">
+                  <div className="flex items-center justify-between">
+                    <span className="text-xs font-semibold tracking-widest text-[#83A52F]">
+                      ENGINEERED SOLUTIONS
+                    </span>
+
+                    <div className="flex h-12 w-12 items-center justify-center bg-[#83A52F]/10 text-[#83A52F] transition-colors group-hover:bg-[#83A52F] group-hover:text-black">
+                      <Icon size={23} strokeWidth={1.6} />
+                    </div>
                   </div>
+
+                  <h3 className="mt-8 max-w-xs text-2xl font-bold leading-snug text-[#080808] transition-colors group-hover:text-white md:text-3xl">
+                    {service.title}
+                  </h3>
+
+                  <p className="mt-5 text-sm leading-7 text-gray-500 transition-colors group-hover:text-white/60">
+                    {service.description}
+                  </p>
+
+                  <div className="mt-8 border-t border-black/10 pt-6 group-hover:border-white/15">
+                    <ul className="space-y-4">
+                      {service.details.map((detail) => (
+                        <li
+                          key={detail}
+                          className="flex items-start gap-3 text-sm text-gray-600 transition-colors group-hover:text-white/75"
+                        >
+                          <span className="mt-1.5 h-1.5 w-1.5 shrink-0 bg-[#83A52F]" />
+                          {detail}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <a
+                    href="/contact"
+                    className="mt-auto flex items-center gap-2 pt-9 text-sm font-semibold text-[#83A52F]"
+                  >
+                    Discuss this service
+                    <ArrowUpRight size={17} />
+                  </a>
                 </div>
-
-                <h3 className="mt-12 max-w-xs text-2xl font-bold leading-snug text-[#080808] transition-colors group-hover:text-white md:text-3xl">
-                  {service.title}
-                </h3>
-
-                <p className="mt-5 text-sm leading-7 text-gray-500 transition-colors group-hover:text-white/60">
-                  {service.description}
-                </p>
-
-                <div className="mt-8 border-t border-black/10 pt-6 group-hover:border-white/15">
-                  <ul className="space-y-4">
-                    {service.details.map((detail) => (
-                      <li
-                        key={detail}
-                        className="flex items-start gap-3 text-sm text-gray-600 transition-colors group-hover:text-white/75"
-                      >
-                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 bg-[#83A52F]" />
-                        {detail}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <a
-                  href="/contact"
-                  className="mt-auto flex items-center gap-2 pt-9 text-sm font-semibold text-[#83A52F]"
-                >
-                  Discuss this service
-                  <ArrowUpRight size={17} />
-                </a>
               </article>
             );
           })}
+        </div>
+
+        {/* Integrated safety capabilities */}
+        <div className="mt-24">
+          <div className="mb-10 flex flex-col justify-between gap-5 md:flex-row md:items-end">
+            <div>
+              <p className="mb-4 text-xs font-bold uppercase tracking-[0.3em] text-[#83A52F]">
+                Safety in Action
+              </p>
+
+              <h3 className="text-3xl font-bold tracking-tight text-[#080808] md:text-4xl">
+                Protection across every system.
+              </h3>
+            </div>
+
+            <p className="max-w-md text-sm leading-7 text-gray-500">
+              From detection and alarms to suppression and firefighting
+              infrastructure, explore some of the systems we work with.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+            {safetyHighlights.map((item) => (
+              <div key={item.title} className="group">
+                <div className="relative aspect-[4/3] overflow-hidden bg-[#F4F4F1]">
+                  <Image
+                    src={item.image}
+                    alt={item.alt}
+                    fill
+                    sizes="(max-width: 768px) 50vw, 25vw"
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                </div>
+
+                <h4 className="mt-4 text-sm font-bold text-[#080808]">
+                  {item.title}
+                </h4>
+              </div>
+            ))}
+          </div>
         </div>
 
         {/* Additional services */}
@@ -167,10 +257,16 @@ export default function Services() {
                 <div
                   key={service.title}
                   className={`py-9 md:px-7 ${
-                    index !== 0 ? "border-t border-black/10 md:border-l md:border-t-0" : ""
+                    index !== 0
+                      ? "border-t border-black/10 md:border-l md:border-t-0"
+                      : ""
                   }`}
                 >
-                  <Icon size={25} className="text-[#83A52F]" strokeWidth={1.5} />
+                  <Icon
+                    size={25}
+                    className="text-[#83A52F]"
+                    strokeWidth={1.5}
+                  />
 
                   <h4 className="mt-6 text-lg font-bold text-[#080808]">
                     {service.title}
