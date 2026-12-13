@@ -54,6 +54,14 @@ const projects = [
     image: "/images/fire-systems/fire-pump-installation.jpg",
     href: "/projects/fire-pump-installation",
   },
+
+  {
+    title: "Fire detection suppression system installation",
+    year: "",
+    category: "Fire Safety",
+    image: "/images/fire-systems/fire-alarm-control-panel-configuration.jpg",
+    href: "/projects/fire-detection-suppression-system-installation",
+  },
 ];
 
 export default function ProjectsPage() {

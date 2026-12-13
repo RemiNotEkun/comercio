@@ -7,25 +7,25 @@ import {
   ArrowLeft,
   ArrowUpRight,
   MapPin,
-  CalendarDays,
   Droplets,
 } from "lucide-react";
 
 const gallery = [
-  {
+   {
     title: "Tank Installation",
     description: "Installation process of the galvanized steel tank.",
-    image: "/images/projects/kogi-braithwaite-tank/installation-1.jpg",
+    image: "/images/projects/kogi-braithwaite-tank/main.jpg",
   },
+ 
   {
-    title: "Tank Assembly",
-    description: "The tank structure during assembly.",
+    title: " Completed Tank Assembly",
+    description: "The tank structure During assembly.",
     image: "/images/projects/kogi-braithwaite-tank/installation-2.jpg",
   },
   {
-    title: "Completed Tank",
-    description: "The completed water storage installation.",
-    image: "/images/projects/kogi-braithwaite-tank/main.jpg",
+    title: "Completed Tank Assembly",
+    description: "The completed water storage installation..",
+    image: "/images/projects/kogi-braithwaite-tank/installation-1.jpg",
   },
 ];
 
@@ -46,7 +46,7 @@ export default function KogiBraithwaiteTankPage() {
           </Link>
 
           <p className="text-[#83A52F] text-xs font-bold tracking-[0.25em] uppercase mb-6">
-            Water Storage Project / 2023
+            Water Storage Project /
           </p>
 
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-semibold leading-[1.08] tracking-tight max-w-5xl">
@@ -75,7 +75,7 @@ export default function KogiBraithwaiteTankPage() {
             </h2>
 
             <p className="text-black/55 leading-8 mb-5">
-              In 2023, Comercio International Limited supplied and installed
+              Comercio International Limited supplied and installed
               a 58,000-litre galvanized steel Braithwaite water tank in Kogi
               State.
             </p>
@@ -112,10 +112,10 @@ export default function KogiBraithwaiteTankPage() {
               </div>
 
               <div className="flex items-start gap-4">
-                <CalendarDays className="text-[#83A52F]" size={21} />
+               
                 <div>
-                  <p className="text-xs text-black/40 mb-2">Year</p>
-                  <p className="text-sm font-semibold">2023</p>
+                  
+                 
                 </div>
               </div>
             </div>
@@ -142,9 +142,7 @@ export default function KogiBraithwaiteTankPage() {
               The project in focus.
             </h2>
 
-            <p className="text-black/50 text-sm leading-7 max-w-xl mt-5">
-              Approved project photographs will be added here once available.
-            </p>
+            
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">

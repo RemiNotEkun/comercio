@@ -7,26 +7,27 @@ import {
   ArrowLeft,
   ArrowUpRight,
   MapPin,
-  CalendarDays,
   Droplets,
 } from "lucide-react";
 
 const gallery = [
+
   {
-    title: "Tank Panel Installation",
-    description: "Installation and assembly of the GRP tank panels.",
-    image: "/images/projects/kogi-grp-tank/installation-1.jpg",
+    title: "Completed Installation",
+    description: "Supply of GRP tank panels.",
+    image: "/images/projects/kogi-grp-tank/main.jpg",
   },
   {
     title: "Tank Structure",
     description: "The assembled tank structure during the project.",
-    image: "/images/projects/kogi-grp-tank/installation-2.jpg",
+    image: "/images/projects/kogi-grp-tank/installation-1.jpg",
   },
   {
     title: "Completed Installation",
     description: "The completed GRP water storage installation.",
-    image: "/images/projects/kogi-grp-tank/main.jpg",
+    image: "/images/projects/kogi-grp-tank/installation-2.jpg",
   },
+ 
 ];
 
 export default function KogiGrpTankPage() {
@@ -46,7 +47,7 @@ export default function KogiGrpTankPage() {
           </Link>
 
           <p className="text-[#83A52F] text-xs font-bold tracking-[0.25em] uppercase mb-6">
-            Water Storage Project / 2023
+            Water Storage Project / 
           </p>
 
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-semibold leading-[1.08] tracking-tight max-w-5xl">
@@ -56,7 +57,7 @@ export default function KogiGrpTankPage() {
           </h1>
 
           <p className="text-white/55 max-w-2xl text-base md:text-lg leading-8 mt-8">
-            A large-capacity water storage installation delivered in Kogi
+            A large capacity water storage installation delivered in Kogi
             State, demonstrating our commitment to dependable water
             infrastructure solutions.
           </p>
@@ -76,7 +77,7 @@ export default function KogiGrpTankPage() {
             </h2>
 
             <p className="text-black/55 leading-8 mb-5">
-              In 2023, Comercio International Limited supplied and installed
+              Comercio International Limited supplied and installed
               a 350,000-litre Glass Reinforced Plastic (GRP) water tank in
               Kogi State.
             </p>
@@ -114,10 +115,10 @@ export default function KogiGrpTankPage() {
               </div>
 
               <div className="flex items-start gap-4">
-                <CalendarDays className="text-[#83A52F]" size={21} />
+                
                 <div>
-                  <p className="text-xs text-black/40 mb-2">Year</p>
-                  <p className="text-sm font-semibold">2023</p>
+                 
+                  
                 </div>
               </div>
             </div>

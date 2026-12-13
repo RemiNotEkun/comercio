@@ -14,17 +14,19 @@ import {
 
 const gallery = [
   {
-    title: "Fire Pump Set Supply",
+    title: "Fire Pump set supply",
+    image: "/images/fire-systems/fire-pump-set-supply.jpg",
+  },
+  {
+    title: "Installed fire pump set",
     image: "/images/fire-systems/fire-pump-installation.jpg",
   },
   {
-    title: "Pump Installation",
+    title: "Installed fire pump set",
     image: "/images/fire-systems/fire-pump-set-installed.jpg",
   },
-  {
-    title: "Completed Pump System",
-    image: "/images/fire-systems/fm200-installation.jpg",
-  },
+ 
+
 ];
 
 export default function FirePumpPage() {

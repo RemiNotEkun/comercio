@@ -7,7 +7,6 @@ import {
   ArrowLeft,
   ArrowUpRight,
   MapPin,
-  CalendarDays,
   Flame,
   ShieldCheck,
 } from "lucide-react";
@@ -18,13 +17,10 @@ const gallery = [
     image: "/images/fire-systems/fire-hydrant-pipes-installation.jpg",
   },
   {
-    title: "Hose Cabinet Installation",
+    title: "Fire hydrant and Hose Cabinet Installation",
     image: "/images/fire-systems/fire-hydrant-hose-cabinet.jpg",
   },
-  {
-    title: "Fire Protection System",
-    image: "/images/fire-systems/fire-pump-set-supply.jpg",
-  },
+  
 ];
 
 export default function FireHydrantPage() {
@@ -104,10 +100,9 @@ export default function FireHydrantPage() {
               </div>
 
               <div className="flex gap-4">
-                <CalendarDays className="text-[#83A52F]" size={21} />
+                
                 <div>
-                  <p className="mb-2 text-xs text-black/40">Year</p>
-                  <p className="text-sm font-semibold">2023</p>
+                
                 </div>
               </div>
 

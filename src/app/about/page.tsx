@@ -97,7 +97,7 @@ export default function AboutPage() {
             <div className="space-y-6 text-base leading-8 text-gray-500">
               <p>
                 Comercio International Limited is a Nigerian engineering
-                company specialising in the sales and installation of water
+                company specializes in the sales and installation of water
                 tanks, fire pump systems and integrated safety solutions.
               </p>
 
