@@ -40,7 +40,7 @@ const projects = [
   },
   {
     title: "Fire Hydrant System Installation",
-    location: "Project location to be confirmed",
+    location: "",
     year: "",
     category: "Fire Safety",
     image: "/images/fire-systems/fire-hydrant-hose-cabinet.jpg",
@@ -48,7 +48,7 @@ const projects = [
   },
   {
     title: "Fire Pump Set Installation",
-    location: "Project location to be confirmed",
+    location: "",
     year: "",
     category: "Fire Safety",
     image: "/images/fire-systems/fire-pump-installation.jpg",
