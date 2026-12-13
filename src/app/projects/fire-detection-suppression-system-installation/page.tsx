@@ -27,7 +27,7 @@ const gallery = [
   },
 
    {
-    title: "Testing of manuel call point",
+    title: "Installation of Manual Call Point",
     image: "/images/fire-systems/manual-call-point-testing.jpg",
   },
 

@@ -10,7 +10,7 @@ const projects = [
     category: "Water Tanks",
     title: "392,000 Litres Galvanized Steel Braithwaite Tank",
     location: "Borno State",
-    year: "2023",
+    year: "",
     description: "Supply and installation of a large-capacity galvanized steel water storage tank.",
     image: "/images/projects/borno-tank/main.jpg",
   },
@@ -19,7 +19,7 @@ const projects = [
     category: "Water Tanks",
     title: "350,000 Litres GRP Tank",
     location: "Kogi State",
-    year: "2023",
+    year: "",
     description: "Installation of a GRP water storage tank.",
     image: "/images/projects/kogi-grp-tank/main.jpg"
   },
@@ -28,7 +28,7 @@ const projects = [
     category: "Water Tanks",
     title: "58,000 Litres Galvanized Steel Braithwaite Tank",
     location: "Kogi State",
-    year: "2023",
+    year: "",
     description: "Supply and installation of a galvanized steel water storage tank.",
     image: "/images/projects/kogi-braithwaite-tank/main.jpg"
   },
@@ -37,7 +37,7 @@ const projects = [
     category: "Water Tanks",
     title: "76,000 Litres Galvanized Steel Braithwaite Tank",
     location: "Edo State",
-    year: "2023",
+    year: "",
     description: "Supply and installation of a galvanized steel water storage tank.",
     image: "/images/projects/edo-tank/main.jpg"
   },
@@ -46,7 +46,7 @@ const projects = [
     category: "Fire Safety",
     title: "Fire Hydrant System",
     location: "",
-    year: "2023",
+    year: "",
     description: "Installation and commissioning of a fire hydrant system.",
     image: "/images/fire-systems/fire-hydrant-hose-cabinet.jpg"
   },
@@ -55,7 +55,7 @@ const projects = [
     category: "Fire Safety",
     title: "Fire Pump Installation",
     location: "",
-    year: "2024",
+    year: "",
     description: "Supply and installation of fire pump equipment.",
     image: "/images/fire-systems/fire-pump-installation.jpg"
   },

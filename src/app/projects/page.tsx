@@ -9,7 +9,7 @@ const projects = [
   {
     title: "392,000L Galvanized Steel Braithwaite Tank",
     location: "Borno State",
-    year: "2023",
+    year: "",
     category: "Water Storage",
     image: "/images/projects/borno-tank/main.jpg",
     href: "/projects/borno-braithwaite-tank",
@@ -17,7 +17,7 @@ const projects = [
   {
     title: "350,000L GRP Water Tank",
     location: "Kogi State",
-    year: "2023",
+    year: "",
     category: "Water Storage",
     image: "/images/projects/kogi-grp-tank/main.jpg",
     href: "/projects/kogi-grp-tank",
@@ -25,7 +25,7 @@ const projects = [
   {
     title: "58,000L Galvanized Steel Braithwaite Tank",
     location: "Kogi State",
-    year: "2023",
+    year: "",
     category: "Water Storage",
     image: "/images/projects/kogi-braithwaite-tank/main.jpg",
     href: "/projects/kogi-braithwaite-tank",
@@ -33,7 +33,7 @@ const projects = [
   {
     title: "76,000L Galvanized Steel Braithwaite Tank",
     location: "Edo State",
-    year: "2023",
+    year: "",
     category: "Water Storage",
     image: "/images/projects/edo-tank/main.jpg",
     href: "/projects/edo-braithwaite-tank",
@@ -56,7 +56,7 @@ const projects = [
   },
 
   {
-    title: "Fire detection suppression system installation",
+    title: "Fire detection and Suppression system installation",
     year: "",
     category: "Fire Safety",
     image: "/images/fire-systems/fire-alarm-control-panel-configuration.jpg",

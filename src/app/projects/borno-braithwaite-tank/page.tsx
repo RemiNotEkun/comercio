@@ -38,7 +38,7 @@ export default function BornoTankProject() {
 
             <p className="mt-7 text-gray-600 text-base md:text-lg leading-8 max-w-lg">
               Supply and installation of a large-capacity galvanized steel
-              Braithwaite water tank in Borno State, delivered in 2023.
+              Braithwaite water tank in Borno State.
             </p>
 
             <div className="grid grid-cols-2 gap-8 mt-10 border-t border-gray-300 pt-7 max-w-md">
@@ -53,7 +53,7 @@ export default function BornoTankProject() {
                 <p className="text-xs text-gray-500 uppercase tracking-widest">
                   Completion Year
                 </p>
-                <p className="font-semibold text-black mt-2">2023</p>
+                <p className="font-semibold text-black mt-2"></p>
               </div>
 
               <div>
@@ -101,7 +101,7 @@ export default function BornoTankProject() {
 
           <div className="lg:col-span-2">
             <p className="text-gray-600 leading-8">
-              In 2023, Comercio International Limited undertook the supply
+              Comercio International Limited undertook the supply
               and installation of a 392,000-litre galvanized steel
               Braithwaite water tank in Borno State. The project demonstrates
               our experience in delivering large-capacity water storage
@@ -149,10 +149,7 @@ export default function BornoTankProject() {
             </h2>
           </div>
 
-          <p className="text-gray-500 text-sm leading-7 max-w-sm">
-            A closer look at the project will be added here as approved
-            installation and completion photographs become available.
-          </p>
+          
         </div>
 
         <div className="grid md:grid-cols-2 gap-6">
@@ -168,7 +165,7 @@ export default function BornoTankProject() {
 
           <div className="relative aspect-[4/3] bg-[#E5E6E0]">
             <Image
-              src="/images/projects/borno-tank/installation-2.jpg"
+              src="/images/projects/borno-tank/main.jpg"
               alt="Borno State water tank project installation detail"
               fill
               className="object-cover"

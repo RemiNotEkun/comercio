@@ -471,3 +471,17 @@ button {
     letter-spacing: 1px;
   }
 }
+
+
+
+@keyframes breathe {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(131, 165, 47, 0.25);
+  }
+
+  50% {
+    transform: scale(1.035);
+    box-shadow: 0 0 0 7px rgba(131, 165, 47, 0);
+  }
+}

@@ -13,12 +13,12 @@ import {
 const gallery = [
 
   {
-    title: "Completed Installation",
+    title: "",
     description: "Supply of GRP tank panels.",
     image: "/images/projects/kogi-grp-tank/main.jpg",
   },
   {
-    title: "Tank Structure",
+    title: "The installation of GRP Tank panels",
     description: "The assembled tank structure during the project.",
     image: "/images/projects/kogi-grp-tank/installation-1.jpg",
   },
