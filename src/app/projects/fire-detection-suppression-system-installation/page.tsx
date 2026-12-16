@@ -48,6 +48,10 @@ const gallery = [
     title: "Installed sprinklers for LPG tanks",
     image: "/images/fire-systems/lpg-sprinklers-installed.jpg",
   },
+  {
+    title: "FM 200 Installed",
+    image: "/images/fire-systems/FM 200 Installed.jpeg",
+  },
 ];
 
 export default function FireDetectionPage() {

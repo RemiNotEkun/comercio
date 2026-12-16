@@ -20,7 +20,14 @@ const gallery = [
     title: "Fire hydrant and Hose Cabinet Installation",
     image: "/images/fire-systems/fire-hydrant-hose-cabinet.jpg",
   },
-  
+   {
+    title: "Fire Hose reel Installation",
+    image: "/images/fire-systems/Fire Hose reel Installation.jpeg",
+  },
+  {
+    title: "Fire Hose Reel in Cabinet",
+    image: "/images/fire-systems/Fire Hose Reel in Cabinet.jpeg",
+  },
 ];
 
 export default function FireHydrantPage() {

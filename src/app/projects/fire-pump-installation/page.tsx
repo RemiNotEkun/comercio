@@ -25,6 +25,10 @@ const gallery = [
     title: "Installed fire pump set",
     image: "/images/fire-systems/fire-pump-set-installed.jpg",
   },
+  {
+    title: "Fire pump installed",
+    image: "/images/fire-systems/Fire pump Installed.jpeg",
+  },
  
 
 ];
