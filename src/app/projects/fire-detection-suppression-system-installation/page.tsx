@@ -35,6 +35,10 @@ const gallery = [
     title: "FM 200 Installation",
     image: "/images/fire-systems/fm200-installation.jpg",
   },
+   {
+    title: "FM 200 Installed",
+    image: "/images/fire-systems/FM 200 Installed.jpeg",
+  },
     {
     title: "CO2 suppression system installation",
     image: "/images/fire-systems/co2-suppression-system-installation.jpg",
@@ -48,10 +52,7 @@ const gallery = [
     title: "Installed sprinklers for LPG tanks",
     image: "/images/fire-systems/lpg-sprinklers-installed.jpg",
   },
-  {
-    title: "FM 200 Installed",
-    image: "/images/fire-systems/FM 200 Installed.jpeg",
-  },
+ 
 ];
 
 export default function FireDetectionPage() {
