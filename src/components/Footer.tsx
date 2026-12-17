@@ -105,13 +105,25 @@ export default function Footer() {
                 +234 (811) 144-1242
               </a>
 
-              <a
-                href="mailto:info@comerciointl.com"
-                className="flex items-start gap-3 break-all text-sm leading-6 text-white/60 transition-colors hover:text-[#83A52F]"
-              >
-                <Mail size={17} className="mt-1 shrink-0" />
-                info@comerciointl.com
-              </a>
+             <div className="flex items-start gap-3 text-sm leading-6 text-white/60">
+  <Mail size={17} className="mt-1 shrink-0" />
+
+  <div className="flex flex-col">
+    <a
+      href="mailto:info@comerciointl.com"
+      className="break-all transition-colors hover:text-[#83A52F]"
+    >
+      info@comerciointl.com
+    </a>
+
+    <a
+      href="mailto:comerciointernationalltd@gmail.com"
+      className="break-all transition-colors hover:text-[#83A52F]"
+    >
+      comerciointernationalltd@gmail.com
+    </a>
+  </div>
+</div>
 
               <div className="flex items-start gap-3 text-sm leading-6 text-white/60">
                 <MapPin size={17} className="mt-1 shrink-0" />

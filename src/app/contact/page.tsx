@@ -30,6 +30,12 @@ const contactDetails = [
     href: "mailto:info@comerciointl.com",
   },
   {
+    icon: Mail,
+    title: "Email Address",
+    value: " comerciointernationalltd@gmail.com",
+    href: "mailto: comerciointernationalltd@gmail.com",
+  },
+  {
     icon: MapPin,
     title: "Our Office",
     value:

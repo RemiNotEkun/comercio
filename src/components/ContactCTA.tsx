@@ -56,12 +56,21 @@ export default function ContactCTA() {
                 </p>
               </div>
 
-              <a
-                href="mailto:info@comerciointl.com"
-                className="mt-4 block break-all text-lg font-bold transition-opacity hover:opacity-60"
-              >
-                info@comerciointl.com
-              </a>
+            <div className="flex flex-col gap-2">
+  <a
+    href="mailto:info@comerciointl.com"
+    className="block break-all text-lg font-bold transition-opacity hover:opacity-60"
+  >
+    info@comerciointl.com
+  </a>
+
+  <a
+    href="mailto:comerciointernationalltd@gmail.com"
+    className="block break-all text-lg font-bold transition-opacity hover:opacity-60"
+  >
+    comerciointernationalltd@gmail.com
+  </a>
+</div>
             </div>
           </div>
         </div>
